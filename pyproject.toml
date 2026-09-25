@@ -1,0 +1,32 @@
+# Dependencies of the MoRE code, pinned to the versions used for the paper.
+#
+# Usage (from this folder):
+#   uv sync                  # creates .venv; then run scripts with `uv run python ...`
+#   pip install -e .         # alternative: installs the dependencies into the current env
+#
+# No package is installed: the scripts put this folder and scattermoe/ on the Python path.
+# Optional, for --attn_implementation flash_cute on B200 GPUs: pip install --pre flash-attn-4
+
+[project]
+name = "more-router"
+version = "0.1.0"
+description = "Mixture of experts with fused low-rank routing (MoRE): kernels, training and evaluation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.9.1",            # brings triton 3.5.1
+    "transformers==4.57.3",
+    "accelerate==1.12.0",
+    "datasets==4.4.2",
+    "lm-eval==0.4.11",
+    "numpy>=2.0",
+    "safetensors>=0.7.0",
+    "matplotlib>=3.10",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []

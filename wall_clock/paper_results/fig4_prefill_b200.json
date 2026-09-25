@@ -1,0 +1,562 @@
+{
+ "64_64": {
+  "h": 64,
+  "M": 64,
+  "fwd_moe": 2.3283099365234374,
+  "fwd_more": 1.5491316223144531,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_128": {
+  "h": 64,
+  "M": 128,
+  "fwd_moe": 2.9491937255859373,
+  "fwd_more": 1.5609870910644532,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_256": {
+  "h": 64,
+  "M": 256,
+  "fwd_moe": 4.2214117431640625,
+  "fwd_more": 1.6045216369628905,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_512": {
+  "h": 64,
+  "M": 512,
+  "fwd_moe": 4.553779296875,
+  "fwd_more": 1.6975335693359375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_1024": {
+  "h": 64,
+  "M": 1024,
+  "fwd_moe": 5.450731201171875,
+  "fwd_more": 1.8849656677246094,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_2048": {
+  "h": 64,
+  "M": 2048,
+  "fwd_moe": 7.2558642578125,
+  "fwd_more": 2.260950622558594,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_4096": {
+  "h": 64,
+  "M": 4096,
+  "fwd_moe": 10.843394775390625,
+  "fwd_more": 2.983548278808594,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "64_8192": {
+  "h": 64,
+  "M": 8192,
+  "fwd_moe": 20.08603271484375,
+  "fwd_more": 4.427743530273437,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_64": {
+  "h": 128,
+  "M": 64,
+  "fwd_moe": 2.3768820190429687,
+  "fwd_more": 1.5807432556152343,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_128": {
+  "h": 128,
+  "M": 128,
+  "fwd_moe": 2.9734210205078124,
+  "fwd_more": 1.6082247924804687,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_256": {
+  "h": 128,
+  "M": 256,
+  "fwd_moe": 4.274643859863281,
+  "fwd_more": 1.6480332946777343,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_512": {
+  "h": 128,
+  "M": 512,
+  "fwd_moe": 4.609912109375,
+  "fwd_more": 1.7430734252929687,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_1024": {
+  "h": 128,
+  "M": 1024,
+  "fwd_moe": 5.495189208984375,
+  "fwd_more": 1.930017547607422,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_2048": {
+  "h": 128,
+  "M": 2048,
+  "fwd_moe": 7.322140502929687,
+  "fwd_more": 2.307950439453125,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_4096": {
+  "h": 128,
+  "M": 4096,
+  "fwd_moe": 10.950303955078125,
+  "fwd_more": 3.0373965454101564,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "128_8192": {
+  "h": 128,
+  "M": 8192,
+  "fwd_moe": 20.26516845703125,
+  "fwd_more": 4.4868771362304685,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_64": {
+  "h": 256,
+  "M": 64,
+  "fwd_moe": 3.1269635009765624,
+  "fwd_more": 2.3321783447265627,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_128": {
+  "h": 256,
+  "M": 128,
+  "fwd_moe": 3.7539923095703127,
+  "fwd_more": 2.356922454833984,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_256": {
+  "h": 256,
+  "M": 256,
+  "fwd_moe": 5.03291259765625,
+  "fwd_more": 2.413460540771484,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_512": {
+  "h": 256,
+  "M": 512,
+  "fwd_moe": 5.38674560546875,
+  "fwd_more": 2.4912879943847654,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_1024": {
+  "h": 256,
+  "M": 1024,
+  "fwd_moe": 6.295047607421875,
+  "fwd_more": 2.6996591186523435,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_2048": {
+  "h": 256,
+  "M": 2048,
+  "fwd_moe": 8.173627319335937,
+  "fwd_more": 3.0642822265625,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_4096": {
+  "h": 256,
+  "M": 4096,
+  "fwd_moe": 11.90208740234375,
+  "fwd_more": 3.8127432250976563,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "256_8192": {
+  "h": 256,
+  "M": 8192,
+  "fwd_moe": 21.5298876953125,
+  "fwd_more": 5.302702026367188,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_64": {
+  "h": 512,
+  "M": 64,
+  "fwd_moe": 4.627012939453125,
+  "fwd_more": 3.8310226440429687,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_128": {
+  "h": 512,
+  "M": 128,
+  "fwd_moe": 5.242501220703125,
+  "fwd_more": 3.860365905761719,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_256": {
+  "h": 512,
+  "M": 256,
+  "fwd_moe": 6.516668090820312,
+  "fwd_more": 3.886868896484375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_512": {
+  "h": 512,
+  "M": 512,
+  "fwd_moe": 6.896864624023437,
+  "fwd_more": 3.9800369262695314,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_1024": {
+  "h": 512,
+  "M": 1024,
+  "fwd_moe": 7.85938232421875,
+  "fwd_more": 4.172627563476563,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_2048": {
+  "h": 512,
+  "M": 2048,
+  "fwd_moe": 9.816261596679688,
+  "fwd_more": 4.581648864746094,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_4096": {
+  "h": 512,
+  "M": 4096,
+  "fwd_moe": 13.804761962890625,
+  "fwd_more": 5.374046020507812,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "512_8192": {
+  "h": 512,
+  "M": 8192,
+  "fwd_moe": 23.838427734375,
+  "fwd_more": 6.962601928710938,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_64": {
+  "h": 1024,
+  "M": 64,
+  "fwd_moe": 7.664943237304687,
+  "fwd_more": 6.874540405273438,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_128": {
+  "h": 1024,
+  "M": 128,
+  "fwd_moe": 8.283379516601563,
+  "fwd_more": 6.901753540039063,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_256": {
+  "h": 1024,
+  "M": 256,
+  "fwd_moe": 9.55379638671875,
+  "fwd_more": 6.942307739257813,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_512": {
+  "h": 1024,
+  "M": 512,
+  "fwd_moe": 9.970138549804688,
+  "fwd_more": 7.024197998046875,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_1024": {
+  "h": 1024,
+  "M": 1024,
+  "fwd_moe": 11.00513916015625,
+  "fwd_more": 7.226389770507812,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_2048": {
+  "h": 1024,
+  "M": 2048,
+  "fwd_moe": 13.231053466796874,
+  "fwd_more": 7.705126342773437,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_4096": {
+  "h": 1024,
+  "M": 4096,
+  "fwd_moe": 17.616026611328124,
+  "fwd_more": 8.636082763671874,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "1024_8192": {
+  "h": 1024,
+  "M": 8192,
+  "fwd_moe": 28.4372509765625,
+  "fwd_more": 10.44372802734375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_64": {
+  "h": 2048,
+  "M": 64,
+  "fwd_moe": 14.035028076171875,
+  "fwd_more": 13.255960693359375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_128": {
+  "h": 2048,
+  "M": 128,
+  "fwd_moe": 14.64215087890625,
+  "fwd_more": 13.25642822265625,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_256": {
+  "h": 2048,
+  "M": 256,
+  "fwd_moe": 16.003001708984375,
+  "fwd_more": 13.31331787109375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_512": {
+  "h": 2048,
+  "M": 512,
+  "fwd_moe": 16.417396240234375,
+  "fwd_more": 13.412208251953125,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_1024": {
+  "h": 2048,
+  "M": 1024,
+  "fwd_moe": 17.70224365234375,
+  "fwd_more": 13.660970458984375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_2048": {
+  "h": 2048,
+  "M": 2048,
+  "fwd_moe": 20.35801513671875,
+  "fwd_more": 14.25997314453125,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_4096": {
+  "h": 2048,
+  "M": 4096,
+  "fwd_moe": 25.65179443359375,
+  "fwd_more": 15.444547119140625,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "2048_8192": {
+  "h": 2048,
+  "M": 8192,
+  "fwd_moe": 38.211240234375,
+  "fwd_more": 17.640172119140626,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_64": {
+  "h": 4096,
+  "M": 64,
+  "fwd_moe": 26.16972412109375,
+  "fwd_more": 25.37604736328125,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_128": {
+  "h": 4096,
+  "M": 128,
+  "fwd_moe": 26.852294921875,
+  "fwd_more": 25.3881640625,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_256": {
+  "h": 4096,
+  "M": 256,
+  "fwd_moe": 28.303095703125,
+  "fwd_more": 25.49822021484375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_512": {
+  "h": 4096,
+  "M": 512,
+  "fwd_moe": 28.92707275390625,
+  "fwd_more": 25.65728271484375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_1024": {
+  "h": 4096,
+  "M": 1024,
+  "fwd_moe": 30.86345458984375,
+  "fwd_more": 26.13061767578125,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_2048": {
+  "h": 4096,
+  "M": 2048,
+  "fwd_moe": 34.5120703125,
+  "fwd_more": 27.00043212890625,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_4096": {
+  "h": 4096,
+  "M": 4096,
+  "fwd_moe": 41.4158642578125,
+  "fwd_more": 28.5424462890625,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ },
+ "4096_8192": {
+  "h": 4096,
+  "M": 8192,
+  "fwd_moe": 57.5647998046875,
+  "fwd_more": 31.4624365234375,
+  "fb_moe": null,
+  "fb_more": null,
+  "bwd_moe": null,
+  "bwd_more": null
+ }
+}

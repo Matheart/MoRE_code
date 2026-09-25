@@ -1,0 +1,38 @@
+# TriviaQA (rc.nocontext, validation split) with SQuAD-style token F1 (Table 1, TriviaQA F1).
+#
+# Usage: loaded by eval/eval_checkpoint.py through lm-eval's TaskManager(include_path=...):
+#   python eval/eval_checkpoint.py --ckpt <dir> --tasks triviaqa_f1 --num_fewshot 0 --limit 0
+#
+# Prompt "Question: <question>?\nAnswer:", greedy decoding until a newline, period or
+# comma. The score is the maximum token F1 of the prediction against any answer alias
+# (utils.triviaqa_token_f1), so partial answers get partial credit.
+task: triviaqa_f1
+dataset_path: mandarjoshi/trivia_qa
+dataset_name: rc.nocontext
+output_type: generate_until
+training_split: train
+validation_split: validation
+doc_to_text: "Question: {{question}}?\nAnswer:"
+doc_to_target: "{{answer.value}}"
+should_decontaminate: true
+doc_to_decontamination_query: question
+generation_kwargs:
+  until:
+    - "\n"
+    - "."
+    - ","
+  do_sample: false
+  temperature: 0.0
+filter_list:
+  - name: remove_whitespace
+    filter:
+      - function: remove_whitespace
+      - function: take_first
+target_delimiter: " "
+process_results: !function utils.triviaqa_token_f1
+metric_list:
+  - metric: token_f1
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 4.0

@@ -1,0 +1,9 @@
+# Files that the scripts of this repository generate and that are not part of it.
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+uv.lock
+datasets/
+runs/
+wall_clock/results/
